@@ -1,0 +1,30 @@
+{
+  "leosight_uplink": "v1",
+  "task_id": "LS-20260408-0002",
+  "query": "detect wildfires in the Amazon rainforest",
+  "event_type": "wildfire",
+  "priority": 9,
+  "bounds": {
+    "lat_min": -11.5,
+    "lat_max": 4.5,
+    "lon_min": -68.0,
+    "lon_max": -52.0
+  },
+  "vlm_prompt": "Analyze this satellite image for active wildfires or burn scars. Identify smoke plumes, fire fronts, and burned area extent. Estimate progression direction and rate severity 1-5.",
+  "triage_keywords": [
+    "smoke",
+    "fire",
+    "burn",
+    "charred",
+    "flame",
+    "pyrocumulus"
+  ],
+  "tile_count": 0,
+  "tiles": [],
+  "valid_until": "2026-04-09T04:00:08.036335Z",
+  "satellites": [
+    "LEOSight-1",
+    "LEOSight-2",
+    "LEOSight-3"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "leosight_uplink": "v1",
+  "task_id": "LS-20260408-0004",
+  "query": "assess flood damage in the Gulf of Mexico",
+  "event_type": "flood",
+  "priority": 8,
+  "bounds": {
+    "lat_min": 18.0,
+    "lat_max": 32.0,
+    "lon_min": -97.0,
+    "lon_max": -83.0
+  },
+  "vlm_prompt": "Analyze this satellite image for flooding or inundation. Identify flooded roads, buildings, and agricultural areas. Estimate flooded area in km2 and rate severity 1-5.",
+  "triage_keywords": [
+    "inundation",
+    "flood",
+    "water",
+    "submerged",
+    "overflow"
+  ],
+  "tile_count": 8,
+  "tiles": [
+    {
+      "id": "31.53_-89.37",
+      "lat": 31.53153153153153,
+      "lon": -89.36936936936937,
+      "size_km": 10.0,
+      "pri": 0.8
+    },
+    {
+      "id": "29.73_-89.82",
+      "lat": 29.72972972972973,
+      "lon": -89.81981981981981,
+      "size_km": 10.0,
+      "pri": 0.8
+    },
+    {
+      "id": "27.84_-90.27",
+      "lat": 27.837837837837835,
+      "lon": -90.27027027027026,
+      "size_km": 10.0,
+      "pri": 0.8
+    },
+    {
+      "id": "26.04_-90.63",
+      "lat": 26.036036036036034,
+      "lon": -90.63063063063062,
+      "size_km": 10.0,
+      "pri": 0.8
+    },
+    {
+      "id": "24.14_-91.08",
+      "lat": 24.144144144144143,
+      "lon": -91.08108108108108,
+      "size_km": 10.0,
+      "pri": 0.8
+    },
+    {
+      "id": "22.25_-91.53",
+      "lat": 22.25225225225225,
+      "lon": -91.53153153153153,
+      "size_km": 10.0,
+      "pri": 0.8
+    },
+    {
+      "id": "20.45_-91.89",
+      "lat": 20.45045045045045,
+      "lon": -91.89189189189189,
+      "size_km": 10.0,
+      "pri": 0.8
+    },
+    {
+      "id": "18.56_-92.34",
+      "lat": 18.55855855855856,
+      "lon": -92.34234234234233,
+      "size_km": 10.0,
+      "pri": 0.8
+    }
+  ],
+  "valid_until": "2026-04-08T22:00:08.608877Z",
+  "satellites": [
+    "LEOSight-1",
+    "LEOSight-2",
+    "LEOSight-3"
+  ]
+}

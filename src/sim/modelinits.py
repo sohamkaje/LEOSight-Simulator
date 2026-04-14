@@ -62,6 +62,8 @@ from src.models.models_tumbling.modeladacs import init_ModelADACS
 
 from src.models.models_imaging.modelimaginglogicbased import init_ModelImagingLogicBased
 
+from src.models.modelleosightonboard import init_ModelLEOSightOnboard # newly added
+
 modelInitDictionary = {
     "ModelOrbit" : init_ModelOrbit,
     "ModelOrbitOneFullUpdate": init_ModelOrbitOneFullUpdate,
@@ -94,5 +96,7 @@ modelInitDictionary = {
     
     "ModelADACS": init_ModelADACS,
     
-    "ModelImagingLogicBased": init_ModelImagingLogicBased
+    "ModelImagingLogicBased": init_ModelImagingLogicBased,
+
+    "ModelLEOSightOnboard": init_ModelLEOSightOnboard, # newly added
     }

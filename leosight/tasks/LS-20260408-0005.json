@@ -1,0 +1,29 @@
+{
+  "leosight_uplink": "v1",
+  "task_id": "LS-20260408-0005",
+  "query": "detect deforestation in the Amazon",
+  "event_type": "deforestation",
+  "priority": 6,
+  "bounds": {
+    "lat_min": -11.5,
+    "lat_max": 4.5,
+    "lon_min": -68.0,
+    "lon_max": -52.0
+  },
+  "vlm_prompt": "Identify deforestation or illegal logging activity in this image. Estimate cleared area and describe edge patterns. Rate severity 1-5.",
+  "triage_keywords": [
+    "clearing",
+    "logging",
+    "deforestation",
+    "bare soil",
+    "road cut"
+  ],
+  "tile_count": 0,
+  "tiles": [],
+  "valid_until": "2026-04-09T16:00:08.742118Z",
+  "satellites": [
+    "LEOSight-1",
+    "LEOSight-2",
+    "LEOSight-3"
+  ]
+}

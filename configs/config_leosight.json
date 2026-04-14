@@ -1,0 +1,251 @@
+{
+  "_comment": "LEOSight simulation config for CosmicBeats-Simulator.",
+  "_comment2": "3-satellite Sun-synchronous constellation at 550 km, 97.5 deg inclination.",
+  "_comment3": "Place this file at: CosmicBeats-Simulator/configs/config_leosight.json",
+  "_comment4": "Run with: python main.py configs/config_leosight.json",
+
+  "simStartTime": "2024-06-01 00:00:00",
+  "simStopTime":  "2024-06-01 06:00:00",
+  "simTimeStep":  10,
+
+  "nodes": [
+
+    {
+      "nodeClass": "SatBasic",
+      "ID": 1,
+      "name": "LEOSight-1",
+      "models": [
+        {
+          "modelClass": "ModelOrbit",
+          "always_calculate": true,
+          "TLE": [
+            "LEOSight-1",
+            "1 99001U 24001A   24153.00000000  .00001000  00000-0  10000-3 0  9990",
+            "2 99001  97.5000  80.0000 0001000  90.0000 270.0000 15.05000000  1000"
+          ]
+        },
+        {
+          "modelClass": "ModelPower",
+          "powerConsumptions": {
+            "IMAGING": 2.5,
+            "COMPUTE": 25.0,
+            "TRIAGE":  8.0,
+            "ISL_TX":  5.0,
+            "IDLE":    1.5
+          },
+          "powerConfigurations": {
+            "MAX_CAPACITY":     86400,
+            "MIN_CAPACITY":     10000,
+            "INITIAL_CAPACITY": 80000
+          },
+          "powerGenerations": { "SOLAR": 12.0 },
+          "energyEfficiency": 0.85,
+          "alwaysOn": ["IDLE"]
+        },
+        {
+          "modelClass": "ModelHelperFoV",
+          "min_elevation": 5
+        },
+        {
+          "modelClass": "ModelImagingLogicBased",
+          "time_to_image":    2,
+          "image_size":       3000000,
+          "imaging_interval": 2,
+          "self_ctrl":        true
+        },
+        {
+          "modelClass": "ModelDataStore",
+          "queue_size": 500
+        },
+        {
+          "modelClass": "ModelISL",
+          "radioID":           101,
+          "queue_size":        1000,
+          "self_ctrl":         true,
+          "connected_nodeIDs": [2, 3],
+          "radio_physetup": {
+            "frequency":  26000000000,
+            "bandwidth":  10000000,
+            "tx_power":   2.0
+          }
+        },
+        {
+          "modelClass":          "ModelLEOSightOnboard",
+          "triage_threshold":    0.25,
+          "vlm_batch_size":      4,
+          "power_budget_joules": 200.0,
+          "isl_bandwidth_mbps":  10.0
+        }
+      ]
+    },
+
+    {
+      "nodeClass": "SatBasic",
+      "ID": 2,
+      "name": "LEOSight-2",
+      "models": [
+        {
+          "modelClass": "ModelOrbit",
+          "always_calculate": true,
+          "TLE": [
+            "LEOSight-2",
+            "1 99002U 24001B   24153.00000000  .00001000  00000-0  10000-3 0  9991",
+            "2 99002  97.5000 200.0000 0001000  90.0000 270.0000 15.05000000  1001"
+          ]
+        },
+        {
+          "modelClass": "ModelPower",
+          "powerConsumptions": {
+            "IMAGING": 2.5,
+            "COMPUTE": 25.0,
+            "TRIAGE":  8.0,
+            "ISL_TX":  5.0,
+            "IDLE":    1.5
+          },
+          "powerConfigurations": {
+            "MAX_CAPACITY":     86400,
+            "MIN_CAPACITY":     10000,
+            "INITIAL_CAPACITY": 80000
+          },
+          "powerGenerations": { "SOLAR": 12.0 },
+          "energyEfficiency": 0.85,
+          "alwaysOn": ["IDLE"]
+        },
+        {
+          "modelClass": "ModelHelperFoV",
+          "min_elevation": 5
+        },
+        {
+          "modelClass": "ModelImagingLogicBased",
+          "time_to_image":    2,
+          "image_size":       3000000,
+          "imaging_interval": 2,
+          "self_ctrl":        true
+        },
+        {
+          "modelClass": "ModelDataStore",
+          "queue_size": 500
+        },
+        {
+          "modelClass": "ModelISL",
+          "radioID":           201,
+          "queue_size":        1000,
+          "self_ctrl":         true,
+          "connected_nodeIDs": [1, 3],
+          "radio_physetup": {
+            "frequency":  26000000000,
+            "bandwidth":  10000000,
+            "tx_power":   2.0
+          }
+        },
+        {
+          "modelClass":          "ModelLEOSightOnboard",
+          "triage_threshold":    0.25,
+          "vlm_batch_size":      4,
+          "power_budget_joules": 200.0,
+          "isl_bandwidth_mbps":  10.0
+        }
+      ]
+    },
+
+    {
+      "nodeClass": "SatBasic",
+      "ID": 3,
+      "name": "LEOSight-3",
+      "models": [
+        {
+          "modelClass": "ModelOrbit",
+          "always_calculate": true,
+          "TLE": [
+            "LEOSight-3",
+            "1 99003U 24001C   24153.00000000  .00001000  00000-0  10000-3 0  9992",
+            "2 99003  97.5000 320.0000 0001000  90.0000 270.0000 15.05000000  1002"
+          ]
+        },
+        {
+          "modelClass": "ModelPower",
+          "powerConsumptions": {
+            "IMAGING": 2.5,
+            "COMPUTE": 25.0,
+            "TRIAGE":  8.0,
+            "ISL_TX":  5.0,
+            "IDLE":    1.5
+          },
+          "powerConfigurations": {
+            "MAX_CAPACITY":     86400,
+            "MIN_CAPACITY":     10000,
+            "INITIAL_CAPACITY": 80000
+          },
+          "powerGenerations": { "SOLAR": 12.0 },
+          "energyEfficiency": 0.85,
+          "alwaysOn": ["IDLE"]
+        },
+        {
+          "modelClass": "ModelHelperFoV",
+          "min_elevation": 5
+        },
+        {
+          "modelClass": "ModelImagingLogicBased",
+          "time_to_image":    2,
+          "image_size":       3000000,
+          "imaging_interval": 2,
+          "self_ctrl":        true
+        },
+        {
+          "modelClass": "ModelDataStore",
+          "queue_size": 500
+        },
+        {
+          "modelClass": "ModelISL",
+          "radioID":           301,
+          "queue_size":        1000,
+          "self_ctrl":         true,
+          "connected_nodeIDs": [1, 2],
+          "radio_physetup": {
+            "frequency":  26000000000,
+            "bandwidth":  10000000,
+            "tx_power":   2.0
+          }
+        },
+        {
+          "modelClass":          "ModelLEOSightOnboard",
+          "triage_threshold":    0.25,
+          "vlm_batch_size":      4,
+          "power_budget_joules": 200.0,
+          "isl_bandwidth_mbps":  10.0
+        }
+      ]
+    },
+
+    {
+      "nodeClass": "GroundBasic",
+      "ID": 10,
+      "name": "GS-California",
+      "lat":  36.8,
+      "lon": -121.9,
+      "alt":  0,
+      "models": [
+        {
+          "modelClass": "ModelHelperFoV",
+          "min_elevation": 5
+        },
+        {
+          "modelClass": "ModelGenericRadio",
+          "radioID":    1001,
+          "queue_size": 10000,
+          "self_ctrl":  true,
+          "radio_physetup": {
+            "frequency":  26000000000,
+            "bandwidth":  10000000,
+            "tx_power":   10.0
+          }
+        },
+        {
+          "modelClass": "ModelDataStore",
+          "queue_size": 100000
+        }
+      ]
+    }
+
+  ]
+}

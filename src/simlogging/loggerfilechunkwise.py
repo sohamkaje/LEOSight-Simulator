@@ -14,11 +14,7 @@ from src.utils import Time # for time stamp
 import os # for file operations
 import shutil # for file operations
 import atexit
-
-try:
-    from cStringIO import StringIO
-except:
-    from io import StringIO
+from io import StringIO
 
 class LoggerFileChunkwise(ILogger):
    '''

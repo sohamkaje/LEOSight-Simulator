@@ -1,0 +1,29 @@
+{
+  "leosight_uplink": "v1",
+  "task_id": "LS-20260408-0001",
+  "query": "monitor the California coast for oil spills",
+  "event_type": "oil spill",
+  "priority": 8,
+  "bounds": {
+    "lat_min": 33.3,
+    "lat_max": 40.3,
+    "lon_min": -125.4,
+    "lon_max": -118.4
+  },
+  "vlm_prompt": "Analyze this satellite image for signs of oil spills or petroleum contamination. Describe the extent, color, and estimated area of any detected slicks. Rate severity 1-5.",
+  "triage_keywords": [
+    "dark sheen",
+    "iridescent",
+    "slick",
+    "petroleum",
+    "rainbow sheen"
+  ],
+  "tile_count": 0,
+  "tiles": [],
+  "valid_until": "2026-04-09T16:00:07.998861Z",
+  "satellites": [
+    "LEOSight-1",
+    "LEOSight-2",
+    "LEOSight-3"
+  ]
+}

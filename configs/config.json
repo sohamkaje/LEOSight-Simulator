@@ -204,6 +204,6 @@
     "simlogsetup":
     {
         "loghandler": "LoggerCmd",
-        "logfolder": ""
+        "logfolder": "Logs"
     }
 }

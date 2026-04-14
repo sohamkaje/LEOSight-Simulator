@@ -1,0 +1,90 @@
+{
+  "simulation_time": "2026-04-08T16:00:08.773872Z",
+  "workloads": [
+    {
+      "workload": "Oil Spill Detection",
+      "task_id": "LS-20260408-0001",
+      "total_tiles": 0,
+      "total_passes": 24,
+      "total_insights": 0,
+      "mean_latency_s": 0,
+      "p95_latency_s": 0,
+      "mean_bandwidth_kb": 0,
+      "bandwidth_savings_x": 0,
+      "cache_hit_rate": 0,
+      "tip_cue_success_rate": 0.0
+    },
+    {
+      "workload": "Wildfire Early Warning",
+      "task_id": "LS-20260408-0002",
+      "total_tiles": 0,
+      "total_passes": 24,
+      "total_insights": 0,
+      "mean_latency_s": 0,
+      "p95_latency_s": 0,
+      "mean_bandwidth_kb": 0,
+      "bandwidth_savings_x": 0,
+      "cache_hit_rate": 0,
+      "tip_cue_success_rate": 0.0
+    },
+    {
+      "workload": "Maritime Surveillance",
+      "task_id": "LS-20260408-0003",
+      "total_tiles": 30,
+      "total_passes": 24,
+      "total_insights": 48,
+      "mean_latency_s": 2.81,
+      "p95_latency_s": 4.24,
+      "mean_bandwidth_kb": 1.0,
+      "bandwidth_savings_x": 2930.0,
+      "cache_hit_rate": 0.0,
+      "tip_cue_success_rate": 1.0
+    },
+    {
+      "workload": "Flood Assessment",
+      "task_id": "LS-20260408-0004",
+      "total_tiles": 8,
+      "total_passes": 24,
+      "total_insights": 46,
+      "mean_latency_s": 2.66,
+      "p95_latency_s": 4.06,
+      "mean_bandwidth_kb": 0.96,
+      "bandwidth_savings_x": 3057.0,
+      "cache_hit_rate": 0.0,
+      "tip_cue_success_rate": 1.0
+    },
+    {
+      "workload": "Deforestation Monitoring",
+      "task_id": "LS-20260408-0005",
+      "total_tiles": 0,
+      "total_passes": 24,
+      "total_insights": 0,
+      "mean_latency_s": 0,
+      "p95_latency_s": 0,
+      "mean_bandwidth_kb": 0,
+      "bandwidth_savings_x": 0,
+      "cache_hit_rate": 0,
+      "tip_cue_success_rate": 0.0
+    }
+  ],
+  "baselines": {
+    "bent_pipe": {
+      "name": "Bent-Pipe (current SOTA)",
+      "latency_mean_s": 3600.0,
+      "latency_p95_s": 7200.0,
+      "tip_cue_success_rate": 0.08
+    },
+    "earthsight": {
+      "name": "EarthSight (onboard CNN)",
+      "latency_mean_s": 360.0,
+      "latency_p95_s": 900.0,
+      "tip_cue_success_rate": 0.45
+    },
+    "leosight": {
+      "name": "LEOSight (this work)",
+      "latency_mean_s": 2.7350000000000003,
+      "latency_p95_s": 4.24,
+      "tip_cue_success_rate": 1.0
+    }
+  }
+}
